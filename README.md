@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps/MobilePay Payment Module for Adobe Commerce / Magento
+title: Payment module for Adobe Commerce / Magento
 sidebar_label: Introduction
 sidebar_position: 1
 hide_table_of_contents: true
