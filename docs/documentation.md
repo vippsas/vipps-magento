@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps/MobilePay Payment Module for Adobe Commerce User Guide
+title: Payment module for Adobe Commerce user guide
 sidebar_label: User Guide
 sidebar_position: 10
 description: Everything you need to install and configure Vipps/MobilePay payment processing for your Adobe Commerce store.
